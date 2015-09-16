@@ -1,6 +1,6 @@
 Welcome to the main wiki!
 
 #Task Classification Rules
-- floating - No date/time
-- deadline - No start date/time
-- event - Have start and end date/time 
+- Floating - No date/time
+- Deadline - No start date/time
+- Event - Have start and end date/time 
