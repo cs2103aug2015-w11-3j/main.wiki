@@ -19,7 +19,7 @@ Welcome to the main wiki!
 
 **Event** are tasks that have *Start* and *End* date/time 
 
-#ID for tasks
-**MelodyID** is the unique tracking tasks ID for storage and referencing between **Logic** and **Storage**.
+#Celebi object variables
+**Name** is the task name ````String````
 
-**YukkaID** is the tracking task ID for referencing between **GUI** and **Logic**.
+**Description** is the additional information on the task : ````String````
