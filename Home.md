@@ -81,7 +81,7 @@ a | add | new | create
 
 ##Update a task's field
 The _update_ command token comes in the following variations:
-u | upd | update | edit
+u | upd | update | edit | set
 
     _update_ <task field specifier> <task UID> <new value>
 
