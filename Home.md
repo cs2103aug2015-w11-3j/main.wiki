@@ -53,7 +53,23 @@ Mappings of all allowed <task field identifiers> to their corresponding task fie
 ### Date string formats
 Allowed formats to specify dates in all commands.
 
+_Convenience_:
+
+    "now" = current date
+    "tmr"|"tomorrow" = now + 24h
+    "next week" = now + 7*24h
     
+_Absolute_ format:
+
+    <delimiter> = <DL> = '_'|'-'|' '|'/'|'.'|
+    <12-hour hh>:<minutes mm><DL><AM/PM><DL><day><DL><month><DL><year>
+    <24-hour hh>:<minutes mm><DL><day><DL><month><DL><year>
+
+_Absolute examples_:
+
+    07:45 pm 07-10-2015
+    19:50 07/10/2015
+    (time) (date)
 
 ##Create/add a task
 The _add_ command token comes in the following variations:
