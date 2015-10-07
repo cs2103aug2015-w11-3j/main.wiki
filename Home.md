@@ -25,8 +25,11 @@ Welcome to the main wiki!
 **Description** is the additional information on the task : ````String````
 
 #v0.1 command formats
+
+##Restricted tokens
+
 ##Create/add a task
-The _add_ command token comes in the following formats:
+The _add_ command token comes in the following variations:
 a | add | new | create
 
     _add_ <task name>
@@ -34,4 +37,19 @@ a | add | new | create
     _add_ <task name>; from <start date> to <end date>
 
 ##Update a task's field
-    
+The _update_ command token comes in the following variations:
+u | upd | update | edit
+
+    _update_ <task field specifier> <task UID> <new value>
+
+##Delete a task
+The _delete_ command token comes in the following variations:
+d | del | delete | rm | remove
+
+    _delete_ <task UID>
+
+##Exit program
+The _exit_ command token comes in the following variations:
+q | quit | exit
+
+    _exit_
