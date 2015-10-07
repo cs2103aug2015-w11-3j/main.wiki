@@ -46,9 +46,9 @@ Mappings of all allowed <task field identifiers> to their corresponding task fie
     <task field identifier> = no whitespace, accepted values below
     
     <Celebi Field> <-- <task field identifier>
-    Name <-- "name"
-    Start date <-- "start" | "from"
-    End date <-- "end" | "till" | "until" | "due"
+    Name           <-- "name"
+    Start date     <-- "start" | "from"
+    End date       <-- "end" | "till" | "until" | "due"
 
 ### Date string formats
 Allowed formats to specify dates in all commands.
