@@ -26,15 +26,42 @@ Welcome to the main wiki!
 
 #v0.1 command formats
 
-##Restricted tokens
+##Restrictions on command tokens
+
+### Task UID
+Represents the index of the task visible to the user through the UI.
+May not be the same as the actual task's unique id.
+Used to specify a single task for processing.
+
+    <task uid> = Integer [0,2^32)
+
+### Task name
+
+    <task name> = String, disallowed chars = {line breaks, ';'}
+
+### Task field identifiers
+A String to specify a specific task data field for processing.
+Mappings of all allowed <task field identifiers> to their corresponding task fields are shown below
+
+    <task field identifier> = no whitespace, accepted values below
+    
+    <Celebi Field> <-- <task field identifier>
+    Name <-- "name"
+    Start date <-- "start" | "from"
+    End date <-- "end" | "till" | "until" | "due"
+
+### Date string formats
+Allowed formats to specify dates in all commands.
+
+    
 
 ##Create/add a task
 The _add_ command token comes in the following variations:
 a | add | new | create
 
     _add_ <task name>
-    _add_ <task name>; by <date>
-    _add_ <task name>; from <start date> to <end date>
+    _add_ <task name>; by|due <date>
+    _add_ <task name>; from|start <start date> to|till|end|until|due <end date>
 
 ##Update a task's field
 The _update_ command token comes in the following variations:
