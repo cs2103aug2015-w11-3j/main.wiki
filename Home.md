@@ -28,9 +28,10 @@ Welcome to the main wiki!
 ##Create/add a task
 The _add_ command token comes in the following formats:
 a | add | new | create
-`_add_ <task name>
-_add_ <task name>; by <date>
-_add_ <task name>; from <start date> to <end date>`
+
+    _add_ <task name>
+    _add_ <task name>; by <date>
+    _add_ <task name>; from <start date> to <end date>
 
 ##Update a task's field
     
