@@ -33,7 +33,7 @@ Represents the index of the task visible to the user through the UI.
 May not be the same as the actual task's unique id.
 Used to specify a single task for processing.
 
-    <task uid> = Integer range:[0,2^32)
+    <task uid> = Integer range:[0,2^31)
 
 ### Task name
 
