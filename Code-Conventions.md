@@ -8,8 +8,15 @@ Link to coding convention below
 
 ***
 tl;dr? Important highlights below
-### Tabs vs Space
+### Enums and constants
+Have the variable name/enums to be all caps
 
+    private final String MSG_HELP = "HELP ME?!";
+
+    public enum HowDerp{
+        NOT, VERY, EXTREMELY, DERPISH
+    }
+### Tabs vs Space
 
 >Use only spaces, 4 space per tab
 
